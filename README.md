@@ -5,6 +5,12 @@ The **frontend** is a Single Page Application (SPA) and the **backend** provides
 
 ---
 
+**_Frontent Link_** https://aiseotest.netlify.app/
+
+**Backend Link\_** https://aiseo-pvfi.onrender.com (Free instance will spin down with inactivity, which can delay requests by 50 seconds or more.)
+
+---
+
 ## Screenshots
 
 ![Frontend Tests](./screenshot/FE.png)
