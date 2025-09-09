@@ -7,7 +7,7 @@
     "build": "tsc",
     "startD": "node dist/server.js",
     "devD": "ts-node-dev src/server.ts",
-    "start": "node server.js",
+    "start": "node src/server.js",
     "dev": "nodemon server.js",
     "test": "jest"
   },
