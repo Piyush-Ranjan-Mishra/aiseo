@@ -1,0 +1,46 @@
+:root {
+  --bg: #071024;
+  --text: #e6eef8;
+}
+main {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 16px;
+}
+
+@media (max-width: 768px) {
+  main {
+    grid-template-columns: 1fr; /* stack in one column */
+  }
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial;
+  -webkit-font-smoothing: antialiased;
+}
+
+svg :where(circle, rect, g) :focus {
+  outline: 3px solid rgba(59, 130, 246, 0.6);
+  outline-offset: 3px;
+}
+
+/* accessible focus for SVG elements (some browsers need focus styles on svg children) */
+[tabindex]:focus {
+  outline: 3px solid rgba(59, 130, 246, 0.8);
+  outline-offset: 2px;
+}
+button {
+  background: #1f6feb;
+  border: none;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
